@@ -44,7 +44,7 @@
 - Adds developer-defined action buttons to notifications, which remain usable from the history
 - Supports everything the default notifications do, including permanent, progress, and localized messages
 
-![Notifications](https://www.dfreds-modules.com/assets/images/notifications-4fce3130a61ef6edd7b8ce163d0c649c.png)
+![Notifications](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/notifications/img/notifications.png)
 
 ## Getting Started
 
