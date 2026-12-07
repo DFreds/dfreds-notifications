@@ -35,6 +35,13 @@
     <b>DFreds Notifications</b> is a FoundryVTT module that replaces and expands on the default notifications.
 </p>
 
+## Overview
+
+Notifications replaces Foundry's notifications, including the ones sent by other
+modules. It adds **action buttons**, which run something when clicked, and a
+**history** of the session's notifications in a sidebar directory. If you miss a
+notification, you can still read it and use its buttons from the history.
+
 ## Features
 
 - Replaces the default notifications, so everything from Foundry and other modules is rendered by this module automatically
@@ -44,7 +51,7 @@
 - Adds developer-defined action buttons to notifications, which remain usable from the history
 - Supports everything the default notifications do, including permanent, progress, and localized messages
 
-![Notifications](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/notifications/img/notifications.png)
+![Notifications arriving and an action button being clicked](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/notifications/img/notifications.gif)
 
 ## Getting Started
 
