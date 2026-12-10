@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-    <b>DFreds Notifications</b> is a FoundryVTT module that replaces and expands on the default notifications.
+    <b>DFreds Notifications</b> is a Foundry VTT module that replaces and extends Foundry's default notifications.
 </p>
 
 ## Overview
