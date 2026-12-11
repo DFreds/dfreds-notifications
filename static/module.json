@@ -1,7 +1,7 @@
 {
     "id": "dfreds-notifications",
     "title": "DFreds Notifications",
-    "description": "A FoundryVTT module that replaces and expands on the default notifications",
+    "description": "A Foundry VTT module that replaces and expands on the default notifications.",
     "version": "1.0.0",
     "compatibility": {
         "minimum": 14,

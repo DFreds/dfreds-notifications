@@ -5,13 +5,6 @@
         "Mute": "Mute",
         "Unmute": "Unmute",
         "NoNotifications": "No notifications yet this session",
-        "SearchNotifications": "Search Notifications",
-        "Type": {
-            "info": "Info",
-            "warning": "Warning",
-            "error": "Error",
-            "success": "Success"
-        },
         "Settings": {
             "Position": {
                 "Name": "Notification Position",
@@ -26,7 +19,7 @@
             },
             "MaxActive": {
                 "Name": "Maximum Notifications",
-                "Hint": "How many notifications can be displayed at once. Any beyond this are queued and shown as earlier ones dismiss. Queued notifications still appear in the history immediately."
+                "Hint": "How many notifications can be displayed at once. Additional notifications are queued and shown as earlier ones close. Queued notifications still appear in the history immediately."
             },
             "Duration": {
                 "Name": "Notification Duration (Seconds)",
