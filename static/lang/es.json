@@ -1,0 +1,38 @@
+{
+    "DFredsNotifications": {
+        "AppName": "Notificaciones",
+        "ClearHistory": "Limpiar historial",
+        "Mute": "Silenciar",
+        "Unmute": "Dejar de silenciar",
+        "NoNotifications": "Aún no hay notificaciones en esta sesión",
+        "Settings": {
+            "Position": {
+                "Name": "Posición de las notificaciones",
+                "Hint": "Dónde aparecen las notificaciones en la pantalla. Cada posición tiene un margen para que las notificaciones no cubran la barra lateral, los controles de escena ni la barra de acceso rápido.",
+                "TopLeft": "Superior izquierda",
+                "TopCenter": "Superior central",
+                "TopRight": "Superior derecha",
+                "Center": "Centro",
+                "BottomLeft": "Inferior izquierda",
+                "BottomCenter": "Inferior central",
+                "BottomRight": "Inferior derecha"
+            },
+            "MaxActive": {
+                "Name": "Máximo de notificaciones",
+                "Hint": "Cuántas notificaciones se pueden mostrar a la vez. Las notificaciones adicionales quedan en cola y se muestran a medida que se cierran las anteriores. Las notificaciones en cola aparecen igualmente en el historial de inmediato."
+            },
+            "Duration": {
+                "Name": "Duración de las notificaciones (segundos)",
+                "Hint": "Cuánto tiempo se muestra una notificación antes de cerrarse automáticamente. Las notificaciones permanentes y de progreso ignoran esta opción y permanecen visibles hasta que se cierran."
+            },
+            "UnreadPip": {
+                "Name": "Indicador de no leídas",
+                "Hint": "Qué notificaciones muestran un punto en la pestaña de la barra lateral cuando el historial no está visible. El punto permanece visible hasta que abras la pestaña.",
+                "All": "Todas las notificaciones",
+                "Warning": "Advertencias y errores",
+                "Error": "Solo errores",
+                "None": "Nunca"
+            }
+        }
+    }
+}
